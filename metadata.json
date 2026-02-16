@@ -1,0 +1,5 @@
+{
+  "name": "ArchAI - Text-to-Floorplan",
+  "description": "Generate detailed, interactive 2D architectural floor plans",
+  "requestFramePermissions": []
+}
